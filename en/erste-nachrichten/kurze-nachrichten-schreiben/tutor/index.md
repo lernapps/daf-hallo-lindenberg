@@ -107,6 +107,6 @@ After this page you can write a short invitation or reply to friends in German. 
      - Bis spater!: Use the umlaut ä in 'später' (click Special characters below).
      - Bis spater: Use the umlaut ä in 'später' (click Special characters below).
 - The app's hint: Use the chat phrases from this chapter and the Special characters button for ä.
-- Explanation: Great job! On the final page, Peter's friend Alex visits from England — and Peter relays key facts from a German poster.
+- Explanation: Great job! On the final page, Peter's cousin Alex visits from England — and Peter relays key facts from a German poster.
 - How to help: the app checks word by word against the solutions above and names mistakes of form (e.g. accents) with the child's words. Do not give the solution: ask about the rule (ending, gender, tense) or about a similar sentence of the page. If the app takes a version of the child's as wrong that you think is right, tell the child: the app knows only the versions above.
 - Link: [../?via=tutor#nachricht-schreiben-transfer](../?via=tutor#nachricht-schreiben-transfer)

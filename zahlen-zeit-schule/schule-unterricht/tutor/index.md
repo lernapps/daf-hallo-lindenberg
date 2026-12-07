@@ -103,7 +103,7 @@ Vokabeln (Deutsch – Englisch): Schulsachen, Schulfächer und Sätze für den U
 
 ### Aufgabe schule-luecken
 
-- Aufgabe: Ergänze Peters Fragen im Deutschkurs.
+- Aufgabe: Ergänze Peters Fragen im Unterricht.
 - Antwortformat: die Lücken auf Deutsch füllen
 - Wie die App Fehler der Form zählt: Groß- und Kleinschreibung richtig mit Hinweis, Akzente falsch, Bindestrich falsch, Apostroph falsch, Satzzeichen egal
 - Einträge (Vorgabe → Lösung):

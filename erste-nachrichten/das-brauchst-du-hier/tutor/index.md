@@ -41,7 +41,7 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurze Erinnerung vor den Nachrichten: Das Verb liebt Platz 2!
 
-Vor deinen eigenen Chatnachrichten eine Mini-Regel – Verb-second word order (Verb-Zweitstellung): Das Verb liebt Platz 2, auch wenn Zeit oder Ort am Satzanfang stehen.
+Vor deinen eigenen Chatnachrichten eine Mini-Regel: Im deutschen Satz liebt das Verb Platz 2 – auch wenn Zeit oder Ort ganz vorn stehen.
 
 **Merke: Kurz-Check im Kopf**
 
