@@ -107,6 +107,6 @@ Vocabulary (German – English): Key numbers and shopping phrases
      - dreizig: 30 is the one exception spelled with ß (use the Special characters button).
      - dreissig: In Germany, 30 is spelled with ß: dreißig.
 - The app's hint: For 25 use ones + und + tens, and remember the ß in 30.
-- Explanation: Great! Now that you know numbers and prices, next Peter adds times and days to his Peter's Notebook calendar.
+- Explanation: Great! Now that you know numbers and prices, next Peter adds times and days to his Lindenberg Notebook calendar.
 - How to help: the app checks word by word against the solutions above and names mistakes of form (e.g. accents) with the child's words. Do not give the solution: ask about the rule (ending, gender, tense) or about a similar sentence of the page. If the app takes a version of the child's as wrong that you think is right, tell the child: the app knows only the versions above.
 - Link: [../?via=tutor#zahlen-schreiben](../?via=tutor#zahlen-schreiben)

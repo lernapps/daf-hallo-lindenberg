@@ -107,6 +107,6 @@ Nach dieser Seite kannst du eine kurze Einladung oder Antwort an Freunde auf Deu
      - Bis spater!: Achte auf den Umlaut ä in „später“ (nutze „Sonderzeichen“).
      - Bis spater: Achte auf den Umlaut ä in „später“ (nutze „Sonderzeichen“).
 - Tipp der App: Nutze die Wendungen aus den Nachrichten in diesem Kapitel und „Sonderzeichen“ für ä.
-- Erklärung: Klasse! Auf der letzten Seite besucht Peters Freund Alex aus England Lindenberg – und Peter gibt Infos von einem deutschen Plakat weiter.
+- Erklärung: Klasse! Auf der letzten Seite besucht Peters Cousin Alex aus England Lindenberg – und Peter gibt Infos von einem deutschen Plakat weiter.
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
 - Link: [../?via=tutor#nachricht-schreiben-transfer](../?via=tutor#nachricht-schreiben-transfer)

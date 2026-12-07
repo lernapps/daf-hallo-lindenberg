@@ -41,7 +41,7 @@ This page is a recap: it goes over something the child should already know, and 
 
 Quick refresher before writing messages: the verb loves spot #2!
 
-Before you write your own messages, one quick rule — Verb-second word order: the verb loves spot #2! I can place the conjugated verb in second position in German statements, including when time or place comes first.
+Before you write your own messages, one quick rule: in German statements, the action verb loves spot #2 — even when a time or place word comes first.
 
 **Remember: Quick mental check**
 
