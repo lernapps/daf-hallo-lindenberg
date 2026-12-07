@@ -128,7 +128,7 @@ blocks:
         languages: { source: en, target: de }
         mode: gap
         task:
-          de: "Ergänze Peters Fragen im Deutschkurs."
+          de: "Ergänze Peters Fragen im Unterricht."
           en: "Complete Peter's classroom phrases."
         items:
           - source: "How do you say 'book' in German?"
