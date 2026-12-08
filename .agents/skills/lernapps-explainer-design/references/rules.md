@@ -1,6 +1,6 @@
 # Explainer rules for planning
 
-The rules a page is planned by. `lernapps check` counts what a number can decide, and the review reads each page
+The rules a page is planned by. `lernapps check` (`validate.mjs`) counts what a number can decide, and the review reads each page
 against the others. A finding names its rule; read that rule's section.
 
 ## Contents
@@ -37,6 +37,9 @@ severity: hint
 
 - At most 350 words to read and 350 in tasks and feedback on a page, at most 4 text blocks in a row, and a figure,
   table or exercise within the first 4 blocks.
+- A reading text (Lesestück) the page is about is no explainer text. Put the comment line `# reading-text` directly above
+  its block, or above a section for every block in it; it then counts apart, with its own limit of 600 words. The
+  comment is no field: the runtime ignores it.
 
 ### `explainer-repetition`: Each thing once
 
@@ -144,6 +147,7 @@ Recognising what the page showed is not yet knowing it. Learners need to use it 
 - A page's exercises go from easy to harder: first recognise or repeat what the page showed, then apply it with other
   values, then in a new situation (another context, a word problem, the reverse question).
 - A `generated` exercise counts by the range of its tasks; one kind of task alone is one level.
+- Even the easiest needs the page (`exercise-needs-the-page`).
 
 ### `explainer-honest-headings`: Headings say what the section does
 
@@ -236,11 +240,13 @@ severity: error
 ```
 
 - A task's figure shows what is given, never the answer. Its caption and `alt` name what is given, not the value
-  to find.
+  to find. The one exception is the `alt` of a `labelled-figure`: it names every marker with its part. The visible
+  figure of a labelling task has no legend (`legend: false`); a figure in a block that explains has one.
 - An exercise component shows nothing before "Prüfen" that answers the task: no counter or live sentence that states
   what is checked, no mark on the right spot. What learners need while they work (how many they marked) is fine
   when the task asks something else.
 - Neither the task's text nor its caption repeats an option.
+- A labelling task asks what the page taught, not what the picture shows.
 
 ## Numbers, mistakes and sources
 
